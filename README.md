@@ -4,7 +4,7 @@ A full-stack decentralized Tic Tac Toe game built on Solana where players can co
 
 ## 🌐 Live Demo
 
-**🚀 [Play Now - Live Website](https://tic-tac-toe-dapp-your-deployment.vercel.app)**
+**🚀 [Play Now - Live Website](https://tic-tac-toe-dapp-one.vercel.app/)**
 
 ![Game Demo](./public/screenshots/demo-screenshot.png) |
 
